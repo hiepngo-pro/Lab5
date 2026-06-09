@@ -1,0 +1,5 @@
+com\lab5\test\UserTest.class
+com\lab5\web\UserServlet.class
+com\lab5\dao\UserManager.class
+com\lab5\entity\User.class
+com\lab5\App.class
